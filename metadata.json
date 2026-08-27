@@ -1,0 +1,6 @@
+{
+  "name": "NextVantaa Global Solutions",
+  "description": "Modern, premium staffing & workforce consulting platform connecting top talent with industry leaders in Technology, Finance, Healthcare, and Engineering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
